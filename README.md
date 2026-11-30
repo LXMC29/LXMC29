@@ -5,7 +5,7 @@
 ### Fullstack Developer
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Fullstack+Developer;Frontend+%2B+Backend+%3D+Full+bugs+%F0%9F%90%9B" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Fullstack+Developer;Frontend+%2B+Backend+%3D+Full+bugs" alt="Typing SVG" />
 </p>
 
 <p>
