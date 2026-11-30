@@ -5,7 +5,7 @@
 ### Fullstack Developer
 
 <p>
-  <img src="./assets/typing.svg" alt="Frontend + Backend = Full bugs 🐛" />
+  <img src="./assets/typing.svg" alt="Frontend + Backend = Full bugs 🐛..." />
 </p>
 
 <p>
