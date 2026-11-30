@@ -5,7 +5,7 @@
 ### Fullstack Developer
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=2F81F7&vCenter=true&width=340&height=30&lines=Frontend+%2B+Backend+%3D+Full+bugs" alt="Frontend + Backend = Full bugs" /> <font size="5">🐛</font>
+  <img src="./assets/typing.svg" alt="Frontend + Backend = Full bugs 🐛" />
 </p>
 
 <p>
